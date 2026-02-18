@@ -14,6 +14,5 @@ style - reference image.
 ```
 ```
 
-next step
-
-- automate and get the data
+- automate and get the data[done] next step
+- have to make card template
