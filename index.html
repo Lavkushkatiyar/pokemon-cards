@@ -14,26 +14,46 @@
 
     main {
       display: flex;
+
+      height: 100vh;
+      width: 100vw;
+    }
+
+    nav {
+      position: fixed;
+      height: 100%;
+      width: 22%;
+      background-color: aqua;
+    }
+
+    .card-container {
+      height: 100%;
+      width: 78%;
+      margin-left: 22%;
+      padding: 1em 1.3em;
+      display: flex;
+      flex-wrap: wrap;
       justify-content: center;
+      gap: 30px;
     }
 
     .card {
-
       padding: 7px;
-      height: 400px;
-      width: 250px;
+      height: 380px;
+      width: 230px;
       background-color: whitesmoke;
       border-radius: 5px;
+      border: 1px solid rgb(154, 153, 153);
     }
 
-    .image {
-      background-color: rgb(186, 185, 185);
+    .image-container {
+      background-color: rgb(215, 215, 215);
       height: 50%;
       width: 100%;
       overflow: hidden;
     }
 
-    .image img {
+    .image-container img {
       display: block;
       width: 100%;
       height: 100%;
@@ -41,11 +61,10 @@
     }
 
     .details {
-      margin-top: 15px;
+      margin-top: 5px;
     }
 
-    .name {
-
+    .header {
       display: flex;
       justify-content: space-between;
     }
@@ -72,6 +91,10 @@
 
     }
 
+    .properties :last-child {
+      border-bottom: 0px;
+    }
+
     .prop {
       font-weight: bold;
 
@@ -83,7 +106,7 @@
       padding-bottom: 3px;
     }
 
-    #value {
+    .value {
       font-weight: 300;
     }
   </style>
@@ -91,18 +114,19 @@
 
 <body>
   <main>
-    <div class="main-container">
+    <nav></nav>
+    <div class="card-container">
       <div class="card">
-        <div class="image">
+        <div class="image-container">
           <img
             src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
             alt="Bulbasaur" />
         </div>
 
         <div class="details">
-          <div class="name">
+          <div class="header">
             <div id="name">
-              <span>Bulbasaur</span>
+              <span>Bulbasaur</span> <!--//mark -->
             </div>
 
             <div id="type">
@@ -113,35 +137,43 @@
 
           <div class="properties">
             <div class="prop">
-              <span id="prop-name">Weight</span>
-              <span id="value">69</span>
+              <span class="prop-name">Weight</span>
+              <span class="value">67</span>
             </div>
-            <div class="properties">
-              <div class="prop">
-                <span id="prop-name">Weight</span>
-                <span id="value">69</span>
-              </div>
-              <div class="properties">
-                <div class="prop">
-                  <span id="prop-name">Weight</span>
-                  <span id="value">69</span>
-                </div>
-                <div class="properties">
-                  <div class="prop">
-                    <span id="prop-name">Weight</span>
-                    <span id="value">64</span>
-                  </div>
-                  <div class="properties">
-                    <div class="prop">
-                      <span id="prop-name">Weight</span>
-                      <span id="value">69</span>
-                    </div>
+            <div class="prop">
+              <span class="prop-name">Base XP</span>
+              <span class="value">45</span>
+            </div>
+            <div class="prop">
+              <span class="prop-name">HP</span>
+              <span class="value">36</span>
+            </div>
+            <div class="prop">
+              <span class="prop-name">Attack</span>
+              <span class="value">78</span>
+            </div>
+            <div class="prop">
+              <span class="prop-name">Defense</span>
+              <span class="value">67</span>
+            </div>
+            <div class="prop">
+              <span class="prop-name">Speed</span>
+              <span class="value">87</span>
+            </div>
 
 
-                  </div>
-                </div>
-              </div>
-            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+    </div>
   </main>
 </body>
 
